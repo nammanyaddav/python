@@ -1,2 +1,2 @@
 # python
-start the python firt code
+start the python first code
